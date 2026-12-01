@@ -5,6 +5,24 @@
  */
 window.NANO_STORIES = [
   {
+    slug: "south-sea-bubble",
+    title: "The South Sea Bubble",
+    cover: "south-sea-bubble/pages/page-01.png",
+    published: "2026-12-01",
+    category: "History",
+    series: "London, 1720",
+    summary: "Tom Fenn carries a green book through the streets of London while his father watches the price of South Sea shares climb. When the family shoemaker puts his savings into the company, Tom learns something about the men behind it that his father can hardly bear to believe."
+  },
+  {
+    slug: "king-arthur-vol2",
+    title: "King Arthur, Part II: The Price of Mercy",
+    cover: "king-arthur-vol2/pages/001.png",
+    published: "2026-12-01",
+    category: "Myth & Literature",
+    series: "King Arthur · Volume II",
+    summary: "Guinevere comes to Arthur for help getting back the barley her neighbors need to sow. At the river, the man who hurts Arthur’s brother also saves his life. Now Kay must listen as Arthur gives that man his word."
+  },
+  {
     slug: "three-musketeers-vol2",
     title: "The Three Musketeers, Volume II: Milady",
     cover: "three-musketeers-vol2/pages/page-01.png",
